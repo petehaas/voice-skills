@@ -1,0 +1,3 @@
+interface:
+  display_name: "Voice Prompt Rewriter"
+  short_description: "Make a prompt sound right aloud"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask Pete"
+  short_description: "Find the right voice skill"
+policy:
+  allow_implicit_invocation: false

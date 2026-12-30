@@ -1,0 +1,25 @@
+{
+  "name": "petehaas",
+  "owner": {
+    "name": "Pete Haas",
+    "url": "https://conversationcurve.com"
+  },
+  "description": "Pete Haas's skills for voice AI developers.",
+  "plugins": [
+    {
+      "name": "petehaas-voice-skills",
+      "source": "./",
+      "description": "Skills for building voice agents that hold up on real calls: spoken prompts, pronunciation, call openings, error recovery, personas and awkward test callers.",
+      "category": "development",
+      "keywords": [
+        "voice-ai",
+        "voice-agents",
+        "tts",
+        "pronunciation",
+        "livekit",
+        "ivr",
+        "conversation-design"
+      ]
+    }
+  ]
+}

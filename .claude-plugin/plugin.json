@@ -1,0 +1,22 @@
+{
+  "name": "petehaas-voice-skills",
+  "version": "0.1.0",
+  "description": "Skills for building voice agents that hold up on real calls: spoken prompts, pronunciation, call openings, error recovery, personas and awkward test callers.",
+  "author": {
+    "name": "Pete Haas",
+    "url": "https://conversationcurve.com"
+  },
+  "homepage": "https://conversationcurve.com",
+  "repository": "https://github.com/petehaas/voice-skills",
+  "license": "MIT",
+  "keywords": [
+    "voice-ai",
+    "voice-agents",
+    "tts",
+    "pronunciation",
+    "livekit",
+    "ivr",
+    "conversation-design"
+  ],
+  "displayName": "Pete Haas Voice Skills"
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup Voice Skills"
+  short_description: "Write a VOICE.md for your project"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Error Recovery"
+  short_description: "Write what it says when stuck"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Pronunciation Fixer"
+  short_description: "Fix words the voice gets wrong"
