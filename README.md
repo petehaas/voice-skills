@@ -86,6 +86,6 @@ It can't hear audio. It gets a word ready for you to listen to, and you decide i
 
 Found a word your voice always gets wrong, or a caller type I missed? [Open an issue](https://github.com/petehaas/voice-skills/issues). Leave out real names, recordings and anything private.
 
-More on voice design at [conversationcurve.com](https://conversationcurve.com) and [YouTube](https://youtube.com/@phaas71).
+More on voice design at [petehaas.com](https://petehaas.com) and [YouTube](https://youtube.com/@phaas71).
 
 MIT license.
